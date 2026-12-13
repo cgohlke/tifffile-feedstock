@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: '3.12'
-  version: "2026.11.26"
+  version: "2026.12.12"
 
 package:
   name: tifffile
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/tifffile/tifffile-${{ version }}.tar.gz
-  sha256: 1ae33db235b269809a1e18e123fbaf19aca8adfbc624b92ab10e83d15b0f12a0
+  sha256: 6a1aa48dafab2a1308d81a7ae87b4a8ba5a72fea38aa49dfdc7c92a3a6e7c85d
 
 build:
   number: 0
